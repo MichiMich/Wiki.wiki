@@ -27,6 +27,14 @@ const walletConnectIcon = <Icon component={WalletConnectIcon} />
 # Moralis web3
 ## install moralis
 npm i react-moralis
+## install dependencies
+### moralis:
+`npm i magic-sdk`
+### metamask/moralis enableWeb3:
+`npm i @metamask/detect-provider`
+`npm i @web3-react/walletconnect-connector`
+### walletconnect
+`npm install @walletconnect/web3-provider`
 ## use moralis - example
 ### start it at your app
 ![image](https://user-images.githubusercontent.com/31065571/161033506-cf8b5dff-4e2f-4c5a-ba77-07f65438ed59.png)
