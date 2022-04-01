@@ -24,6 +24,10 @@ import { ReactComponent as WalletConnectIcon } from "./Icons/walletconnect.svg";
 const meatamaskIcon = <Icon component={MetamaskIcon} />
 const walletConnectIcon = <Icon component={WalletConnectIcon} />
 
+# dynamic created svg
+if a svg is dynamically created in reactjs and needs to be shown the `<img src={yourCreatedSvg}/>` only showed a broken image. This did the trick:
+`<img src={`data:image/svg+xml;utf8,${dyncreatedApe}`} />`
+
 # Moralis web3
 ## install moralis
 npm i react-moralis
