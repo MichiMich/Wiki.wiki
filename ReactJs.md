@@ -54,4 +54,33 @@ function Account() {
 {meatamaskIcon}
 </div>
 
+# using Enums
+the content of the Notification function here changes depending on the account status (coming from moralis)
+`const SERVICE_APE_STATES = {
+    connect: <p>hallo</p>,
+    joinRaffle: <p>ciao</p>
+}
+
+function Notification(choosenApe) {
+
+    const { user, isWeb3Enabled, isWeb3EnableLoading, authenticate, isAuthenticated, isAuthenticating, account, logout } = useMoralis();
+
+    var choosenApe = 'connect'
+
+    if (account) {
+        choosenApe = 'joinRaffle'
+    }
+
+    return (
+        <>
+            <div>
+                {SERVICE_APE_STATES[choosenApe]}
+            </div>
+        </>
+    );
+}
+
+`
+default 'hallo' is shown, if we connect with wallet it shows 'ciao'
+
 
