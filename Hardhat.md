@@ -1,19 +1,19 @@
 
-#install hardhat
+# install hardhat
 npm:
 `npm install --save-dev hardhat`
 yarn:
 `yarn add global hardhat-shorthand`
 
-##installed dependencies
+## installed dependencies
 
-###OpenZeppelin:
+### OpenZeppelin:
 `npm install --save-dev @nomiclabs/hardhat-waffle`
 `npm install --save-dev @openzeppelin/hardhat-upgrades`
 `npm install --save-dev @nomiclabs/hardhat-ethers ethers # peer dependencies`
 `npm install --save-dev @openzeppelin/contracts`
 
-###verfiy contracts
+### verfiy contracts
 `npm install --save-dev @nomiclabs/hardhat-etherscan`
 needs to be added to the hardhat.config.js file : `require("@nomiclabs/hardhat-etherscan");`
 
