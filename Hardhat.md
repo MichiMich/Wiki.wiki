@@ -1,0 +1,34 @@
+
+#install hardhat
+npm:
+`npm install --save-dev hardhat`
+yarn:
+`yarn add global hardhat-shorthand`
+
+##installed dependencies
+
+###OpenZeppelin:
+`npm install --save-dev @nomiclabs/hardhat-waffle`
+`npm install --save-dev @openzeppelin/hardhat-upgrades`
+`npm install --save-dev @nomiclabs/hardhat-ethers ethers # peer dependencies`
+`npm install --save-dev @openzeppelin/contracts`
+
+###verfiy contracts
+`npm install --save-dev @nomiclabs/hardhat-etherscan`
+needs to be added to the hardhat.config.js file : `require("@nomiclabs/hardhat-etherscan");`
+
+# Working with hardhat
+## Create base
+`npx hardhat` and choose "sample project"
+## Deploy with hardhat
+`npx hardhat deploy --network rinkeby`
+## Running js deploy scripts:
+`npx hardhat run scripts/yourscriptname.js`
+
+# Contract specific
+## Contract size
+`yarn add --dev hardhat-contract-sizer`
+add at hardhat.config.js: require('hardhat-contract-sizer');
+`yarn run hardhat size-contracts` shows the current contract size and the change to the previous size
+`yarn run hardhat size-contracts --no-compile` without compiling contract
+
