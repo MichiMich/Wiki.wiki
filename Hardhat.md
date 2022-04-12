@@ -28,7 +28,10 @@ needs to be added to the hardhat.config.js file : `require("@nomiclabs/hardhat-e
 # Contract specific
 ## Contract size
 `yarn add --dev hardhat-contract-sizer`
-add at hardhat.config.js: require('hardhat-contract-sizer');
+
+add at hardhat.config.js: `require('hardhat-contract-sizer');`
+
 `yarn run hardhat size-contracts` shows the current contract size and the change to the previous size
+
 `yarn run hardhat size-contracts --no-compile` without compiling contract
 
