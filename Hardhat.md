@@ -5,10 +5,13 @@ npm:
 yarn:
 `yarn add global hardhat-shorthand`
 
+
 ## installed dependencies
 
-### OpenZeppelin:
+## hardhat-waffle
 `npm install --save-dev @nomiclabs/hardhat-waffle`
+
+### OpenZeppelin:
 `npm install --save-dev @openzeppelin/hardhat-upgrades`
 `npm install --save-dev @nomiclabs/hardhat-ethers ethers # peer dependencies`
 `npm install --save-dev @openzeppelin/contracts`
