@@ -51,3 +51,21 @@ add at hardhat.config.js: `require('hardhat-contract-sizer');`
 # Running tests
 firing all scripts in your test folder:
 `npx hardhat test`
+
+# Interacting with contracts
+## deploy
+`const YourContract= await hre.ethers.getContractFactory("ContractName");` - ContractName needs to be exact name as in your .sol file
+`const yourContract = await ContractName.deploy();`
+
+## getting accounts
+fetching the accounts can be done like this:
+`const accounts = await hre.ethers.getSigners();` which results in an array of addresses
+
+## running functions
+await yourContract.yourFunction()
+## sending value and from account[x]
+this can be achieved by connecting with the wanted address from which the interaction should take place:
+`await yourContract.connect(accounts[1]).yourFunction({ value: 1e15});`
+
+
+
