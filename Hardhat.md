@@ -19,7 +19,7 @@ needs to be added to the hardhat.config.js file : `require("@nomiclabs/hardhat-e
 
 # Working with hardhat
 ## Create base
-`npx hardhat` and choose "sample project"
+`npx hardhat` and choose "create a basic sample project"
 ## Deploy with hardhat
 `npx hardhat deploy --network rinkeby`
 ## Running js deploy scripts:
