@@ -20,6 +20,9 @@ yarn:
 `npm install --save-dev @nomiclabs/hardhat-etherscan`
 needs to be added to the hardhat.config.js file : `require("@nomiclabs/hardhat-etherscan");`
 
+### require statement, chai - testing
+`npm install --save-dev chai`
+
 # Working with hardhat
 ## Create base
 `npx hardhat` and choose "create a basic sample project"
@@ -44,3 +47,7 @@ add at hardhat.config.js: `require('hardhat-contract-sizer');`
 
 `yarn run hardhat size-contracts --no-compile` without compiling contract
 
+
+# Running tests
+firing all scripts in your test folder:
+`npx hardhat test`
