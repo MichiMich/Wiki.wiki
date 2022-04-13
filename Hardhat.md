@@ -24,8 +24,14 @@ needs to be added to the hardhat.config.js file : `require("@nomiclabs/hardhat-e
 ## Create base
 `npx hardhat` and choose "create a basic sample project"
 ## Deploy with hardhat
+### specific networks like rinkeby
 `npx hardhat deploy --network rinkeby`
-## Running js deploy scripts:
+### use local ganach network
+open ganache locally, then run the scripts in ganache like:
+`npx hardhat run yourScript.js --network localhost`
+and it will be fired with local ganache
+
+### Running js deploy scripts:
 `npx hardhat run scripts/yourscriptname.js`
 
 # Contract specific
