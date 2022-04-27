@@ -53,7 +53,8 @@ add at hardhat.config.js: `require('hardhat-contract-sizer');`
 `npx hardhat test`
 ## firing single tests
 test looks like this: `it("does function one", async function () {}`
-`npx hardhat test --grep "does function one"` runs only this statement
+
+runs single statement: `npx hardhat test --grep "does function one"` 
 
 # Interacting with contracts
 ## deploy
