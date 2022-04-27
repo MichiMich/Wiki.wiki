@@ -56,6 +56,15 @@ test looks like this: `it("does function one", async function () {}`
 
 runs single statement: `npx hardhat test --grep "does function one"` 
 
+## firing tests with given key word
+defined tests:
+`it("contractA, test x){}`
+`it("contractA, test y){}`
+`it("contractB, test a){}`
+`it("contractA, test z){}`
+
+run now only test for contractA: `npx hardhat test --grep "contractA"`
+
 # Interacting with contracts
 ## deploy
 `const YourContract= await hre.ethers.getContractFactory("ContractName");` - ContractName needs to be exact name as in your .sol file
