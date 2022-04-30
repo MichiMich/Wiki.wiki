@@ -87,5 +87,20 @@ await yourContract.yourFunction()
 this can be achieved by connecting with the wanted address from which the interaction should take place:
 `await yourContract.connect(accounts[1]).yourFunction({ value: 1e15});`
 
-
-
+# verify contracts
+```
+npx hardhat verify --network networkName contractAddress "constructor argument1" "constructor argument2"
+```
+for example: 
+```
+npx hardhat verify --network rinkeby 0x8741dbc6A3e18d59766379f62eC31E0cae71C0F2 "true" "1000000000000000"
+```
+## verfiy error
+for no such file error i.e.:
+```
+ Error: ENOENT: no such file or directory, open 'C:\Projects\BlockChainDev\OnChainGeneratedNft\artifacts\build-info\a87222a3c0d877415ebf39c5a875c14c.json']
+```
+run:
+```
+npx hardhat clean
+```
