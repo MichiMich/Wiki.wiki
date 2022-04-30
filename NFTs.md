@@ -21,11 +21,22 @@ pasted in the browser it should give an output like this:
 ```
 {"description": "Fully onchain generated AsciiFaces", "image": "data:image/svg+xml;base64,PHN2ZyB3aWR0aD0iMTUwIiBoZWlnaHQ9IjE1MCIgeG1sbnM9Imh0dHA6Ly93d3cudzMub3JnLzIwMDAvc3ZnIj48cmVjdCBoZWlnaHQ9IjE1MCIgd2lkdGg9IjE1MCIgZmlsbD0iYmxhY2siLz48dGV4dCB5PSI1JSIgZmlsbD0id2hpdGUiIHRleHQtYW5jaG9yPSJzdGFydCIgZm9udC1zaXplPSIxOCIgeG1sOnNwYWNlPSJwcmVzZXJ2ZSIgZm9udC1mYW1pbHk9Im1vbm9zcGFjZSI+PHRzcGFuIHg9IjI2JSIgZHk9IjIuNGVtIj4oTyBPKTwvdHNwYW4+PHRzcGFuIHg9IjQwJSIgZHk9IjEuMmVtIj5ePC90c3Bhbj48dHNwYW4geD0iMzIlIiBkeT0iMS4yZW0iPl9fXzwvdHNwYW4+PC90ZXh0Pjwvc3ZnPg==", "name": "AsciiFaces(X X)", "attributes": [{"trait_type": "Facesymmetry", "value":"100"},{"trait_type": "EyeLeft", "value":"O"},{"trait_type": "EyeRight", "value":"O"}]}
 ```
-## validate asset opensea
+
+## validate asset data opensea with query
+
+```
+https://testnets-api.opensea.io/api/v1/assets?owner=WALLETOWNERADDRESS&order_direction=desc&offset=0&limit=LIMIT
+```
+where WALLETOWNERADDRESS is the address of the owner and LIMIT is the limit i.e. a command could look like this:
+```
+https://testnets-api.opensea.io/api/v1/assets?owner=0xc94335Bd274EA15705F90581315E34B334EE78E9&order_direction=desc&offset=0&limit=4
+```
+
+## validate asset data opensea with api
 ```
 https://rinkeby-api.opensea.io/asset/contract_address/tokenId/validate/
 ```
-can give the following output:
+can give the following output which says you need an api for this.
 ![Uploading grafik.png…]()
 In my case the query from contract worked, but on etherscan not
 **etherscan can have problems getting the tokenURI after you once created a invalid metadat format**
