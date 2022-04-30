@@ -1,6 +1,17 @@
 # tokenURI - metadata
 
 
+# looksrare testnet (rinkeby)
+it appeared that all didnt work on opensea, so I switched to looksrare.org and it worked as expected:
+```
+https://rinkeby.looksrare.org/
+```
+![grafik](https://user-images.githubusercontent.com/31065571/166117532-933b22b8-af57-4856-904e-5e4240ed00f3.png)
+
+
+# opensea testnet (rinkeby)
+https://testnets.opensea.io/
+
 # opensea metadata
 ## format:
 ```
@@ -40,7 +51,7 @@ https://rinkeby-api.opensea.io/asset/contract_address/tokenId/validate/
 ```
 can give the following output which says you need an api for this.
 ![grafik](https://user-images.githubusercontent.com/31065571/166117162-7abb0699-59d2-4584-a28e-beb1327ab3ec.png)
-In my case the query from contract worked, but on etherscan not
+In my case the query from contract worked, but on etherscan not - I switched to looksrare and everything worked as expected
 **etherscan can have problems getting the tokenURI after you once created a invalid metadat format**
 
 
