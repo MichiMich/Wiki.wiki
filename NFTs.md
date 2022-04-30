@@ -31,13 +31,15 @@ where WALLETOWNERADDRESS is the address of the owner and LIMIT is the limit i.e.
 ```
 https://testnets-api.opensea.io/api/v1/assets?owner=0xc94335Bd274EA15705F90581315E34B334EE78E9&order_direction=desc&offset=0&limit=4
 ```
+output:
+![grafik](https://user-images.githubusercontent.com/31065571/166117162-7abb0699-59d2-4584-a28e-beb1327ab3ec.png)
 
 ## validate asset data opensea with api
 ```
 https://rinkeby-api.opensea.io/asset/contract_address/tokenId/validate/
 ```
 can give the following output which says you need an api for this.
-![Uploading grafik.png…]()
+![grafik](https://user-images.githubusercontent.com/31065571/166117162-7abb0699-59d2-4584-a28e-beb1327ab3ec.png)
 In my case the query from contract worked, but on etherscan not
 **etherscan can have problems getting the tokenURI after you once created a invalid metadat format**
 
