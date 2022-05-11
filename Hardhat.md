@@ -80,6 +80,7 @@ await expect(deployedContractXY.functionX())
             .withArgs(ArgumentsWhichAreGivenToEvent);
 ```
 example: 
+```
 await expect(nftContract.endMint())
             .to.emit(apeGenerator, 'mintEndedSupplyReduced')
             .withArgs(1);
