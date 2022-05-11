@@ -72,6 +72,19 @@ defined tests:
 
 run now only test for contractA: `npx hardhat test --grep "contractA"`
 
+## events checking
+deployedContractXY which is called **can** differ from contract which should emit the event!
+```
+await expect(deployedContractXY.functionX())
+            .to.emit(deployedContractXY, 'nameOfFiredEvent')
+            .withArgs(ArgumentsWhichAreGivenToEvent);
+```
+example: 
+await expect(nftContract.endMint())
+            .to.emit(apeGenerator, 'mintEndedSupplyReduced')
+            .withArgs(1);
+```
+
 # Interacting with contracts
 ## deploy
 `const YourContract= await hre.ethers.getContractFactory("ContractName");` - ContractName needs to be exact name as in your .sol file
