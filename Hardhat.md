@@ -150,9 +150,7 @@ accounts: [process.env.PRIVKEY]
 }
 }
 ```
-#### bridge eth to arbitrum
-grap some testnet eth here: [chainlink faucet](https://faucets.chain.link/)
-and bridghe it to arbitrum here: [arbitrum bridge](https://bridge.arbitrum.io/)
+
 #### deploy contract
 ```
 npx hardhat run scripts/yourDeployScript.js --network aribtrum
