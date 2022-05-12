@@ -156,3 +156,14 @@ accounts: [process.env.PRIVKEY]
 npx hardhat run scripts/yourDeployScript.js --network aribtrum
 ```
 
+#### verify contract
+for verifying contract we need to set the api. sign up/in and grep api [here](https://arbiscan.io/login)
+config hardhat like this (see [docs](https://hardhat.org/plugins/nomiclabs-hardhat-etherscan.html#multiple-api-keys-and-alternative-block-explorers))
+```
+etherscan: {
+    apiKey: {
+      rinkeby: "Api-key-from-etherscan",
+      arbitrumTestnet: "Api-key-from-arbiscan"
+    }
+```
+
