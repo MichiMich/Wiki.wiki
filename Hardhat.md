@@ -166,4 +166,12 @@ etherscan: {
       arbitrumTestnet: "Api-key-from-arbiscan"
     }
 ```
+#### nft marektplaces testnet
+unfortunately I did not find marketplaces on aribtrum with rinkeby testnet yet.
 
+#### nft marketplaces
+[treasure](https://marketplace.treasure.lol/)
+
+[agoranft](https://agoranft.io/)
+
+[stratosnft](https://stratosnft.io/)
