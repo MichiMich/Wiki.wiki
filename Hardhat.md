@@ -13,6 +13,12 @@ use environmentable variables, defined in a .env file.
 ```
 npm i dotenv
 ```
+the .env file could look like this:
+```
+PRIVKEY=0x
+L2_RPC=https://rinkeby.aribtrum.io/rpc
+```
+
 add the variables of .env in the hardhat config like this
 ```
 require("dotenv").config()
@@ -127,4 +133,18 @@ for no such file error i.e.:
 run:
 ```
 npx hardhat clean
+```
+# networks
+
+## layer 2
+
+### arbitrum
+hardhat networks config
+```
+networks: {
+arbitrum: {
+url: process.env.L2_RPC,
+accounts: [process.env.PRIVKEY]
+}
+}
 ```
