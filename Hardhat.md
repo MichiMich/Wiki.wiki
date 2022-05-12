@@ -8,10 +8,20 @@ yarn:
 
 ## installed dependencies
 
-## useable boilerplate
+### dotenv
+use environmentable variables, defined in a .env file.
+```
+npm i dotenv
+```
+add the variables of .env in the hardhat config like this
+```
+require("dotenv").config()
+```
+
+### useable boilerplate
 `npm install --save-dev @nomiclabs/hardhat-ethers @npm:hardhat-deploy-ethers ethers @nomiclabs/hardhat-etherscan @nomiclabs/hardhat-waffle chai ethereum-waffle hardhat hardhat-contract-sizer hardhat-deploy hardhat-gas-reporter prettier prettier-plugin-solidity solhint solidity-coverage dotenv`
 
-## hardhat-waffle
+### hardhat-waffle
 `npm install --save-dev @nomiclabs/hardhat-waffle`
 
 ### OpenZeppelin:
