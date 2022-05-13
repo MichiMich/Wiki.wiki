@@ -17,11 +17,28 @@ the .env file could look like this:
 ```
 PRIVKEY=0x
 L2_RPC=https://rinkeby.aribtrum.io/rpc
+API_RINKEBY=1234567891011
 ```
 
 add the variables of .env in the hardhat config like this
 ```
 require("dotenv").config()
+```
+
+access the .env file in hardhat config:
+```
+rinkeby: {
+      url: process.env.URL_RINKEBY,
+      accounts: [process.env.PRIVKEY],
+      gas: 2100000,
+      gasPrice: 8000000000
+    },
+  },
+  etherscan: {
+    apiKey: {
+      rinkeby: process.env.API_RINKEBY
+    }
+
 ```
 
 ### useable boilerplate
