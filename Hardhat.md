@@ -64,6 +64,26 @@ needs to be added to the hardhat.config.js file : `require("@nomiclabs/hardhat-e
 
 
 # Working with hardhat
+
+## import functions from another file/helpful_script
+
+file helpflu_script.js:
+
+```
+exports.hi = function () {
+    console.log("juhuuuu");
+}
+```
+import via:
+```
+const helpfulScript = require("../scripts/helpful_scripts.js");
+```
+use function from imported:
+```
+helpfulScript.hi();
+```
+
+
 ## Create base
 `npx hardhat` and choose "create a basic sample project"
 ## Deploy with hardhat
