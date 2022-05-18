@@ -67,7 +67,7 @@ needs to be added to the hardhat.config.js file : `require("@nomiclabs/hardhat-e
 
 ## import functions from another file/helpful_script
 
-file helpflu_script.js:
+file helpful_script.js:
 
 ```
 exports.hi = function () {
@@ -76,7 +76,7 @@ exports.hi = function () {
 ```
 import via:
 ```
-const helpfulScript = require("../scripts/helpful_scripts.js");
+const helpfulScript = require("../scripts/helpful_script.js");
 ```
 use function from imported:
 ```
