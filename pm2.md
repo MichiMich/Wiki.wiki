@@ -1,7 +1,17 @@
 # Process manager
 currently used on my raspberryPi for autostarting files/code
 
-# add program to autostart
+## install
+```
+npm install pm2@latest -g
+```
+## boot strategy
+```
+pm2 startup
+```
+and copy paste the given command from pm2. After this PM2 will generate a file that’s executed when the system starts.
+
+## add program to autostart
 ```
 pm2 start path/to/your/file/index.js
 ```
