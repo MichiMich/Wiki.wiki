@@ -48,9 +48,10 @@ rinkeby: {
 `npm install --save-dev @nomiclabs/hardhat-waffle`
 
 ### OpenZeppelin:
-`npm install --save-dev @openzeppelin/hardhat-upgrades`
-`npm install --save-dev @nomiclabs/hardhat-ethers ethers # peer dependencies`
-`npm install --save-dev @openzeppelin/contracts`
+```
+npm install --save-dev @openzeppelin/hardhat-upgrades @nomiclabs/hardhat-ethers ethers # peer dependencies @openzeppelin/contracts
+```
+
 
 ### verfiy contracts
 `npm install --save-dev @nomiclabs/hardhat-etherscan`
