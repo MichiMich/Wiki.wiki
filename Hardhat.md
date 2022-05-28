@@ -49,7 +49,7 @@ rinkeby: {
 
 ### OpenZeppelin:
 ```
-npm install --save-dev @openzeppelin/hardhat-upgrades @nomiclabs/hardhat-ethers ethers # peer dependencies @openzeppelin/contracts
+npm install --save-dev @openzeppelin/hardhat-upgrades @nomiclabs/hardhat-ethers ethers @openzeppelin/contracts
 ```
 
 
