@@ -1,7 +1,7 @@
 
 # boilerplate
 ```
-npm i --save-dev hardhat dotenv @nomiclabs/hardhat-ethers ethers @nomiclabs/hardhat-etherscan @nomiclabs/hardhat-waffle chai ethereum-waffle hardhat hardhat-contract-sizer hardhat-deploy hardhat-gas-reporter prettier prettier-plugin-solidity solhint solidity-coverage dotenv @openzeppelin/hardhat-upgrades @nomiclabs/hardhat-ethers ethers @openzeppelin/contracts chai
+npm i --save-dev hardhat dotenv @nomiclabs/hardhat-ethers ethers @nomiclabs/hardhat-etherscan @nomiclabs/hardhat-waffle chai ethereum-waffle hardhat hardhat-contract-sizer hardhat-deploy hardhat-gas-reporter prettier prettier-plugin-solidity solhint solidity-coverage dotenv @openzeppelin/hardhat-upgrades @nomiclabs/hardhat-ethers ethers @openzeppelin/contracts chai @npm:hardhat-deploy-ethers
 
 ```
 
@@ -46,9 +46,6 @@ rinkeby: {
     }
 
 ```
-
-### useable boilerplate
-`npm install --save-dev @nomiclabs/hardhat-ethers @npm:hardhat-deploy-ethers ethers @nomiclabs/hardhat-etherscan @nomiclabs/hardhat-waffle chai ethereum-waffle hardhat hardhat-contract-sizer hardhat-deploy hardhat-gas-reporter prettier prettier-plugin-solidity solhint solidity-coverage dotenv`
 
 ### hardhat-waffle
 `npm install --save-dev @nomiclabs/hardhat-waffle`
