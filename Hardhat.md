@@ -11,7 +11,6 @@ npm:
 yarn:
 `yarn add global hardhat-shorthand`
 
-
 ## installed dependencies
 
 ### dotenv
@@ -45,6 +44,14 @@ rinkeby: {
       rinkeby: process.env.API_RINKEBY
     }
 
+```
+
+## configure for typescript usage
+first change the hardhat.config.js to hardhat.config.ts
+and add:
+
+```
+yarn add --dev typescript typechain ts-node @typechain/ethers-v5 @typechain/hardhat @types/chai @types/node
 ```
 
 ### hardhat-waffle
