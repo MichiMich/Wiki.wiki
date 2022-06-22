@@ -108,6 +108,26 @@ and it will be fired with local ganache
 ### Running js deploy scripts:
 `npx hardhat run scripts/yourscriptname.js`
 
+# Mining blocks on local/hardhat chain
+We can actually mine blocks and defining the behaviour of this at hardhat. This can look like this:
+```
+/*this can be used if working on hardhat or localhost network
+ for moving blocks in a way we want it to be
+*/
+import { network } from "hardhat";
+
+export async function moveBlocks(amount: number) {
+    console.log("Moving blocks with amount: " + amount);
+    //lets mine for our local blockchain
+    for (let index = 0; index < amount; index++) {
+        await network.provider.request({
+            method: "evm_mine",
+            params: [],
+        })
+    }
+}
+```
+
 # Contract specific
 ## Contract size
 `yarn add --dev hardhat-contract-sizer`
