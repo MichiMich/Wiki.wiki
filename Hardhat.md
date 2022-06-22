@@ -140,6 +140,14 @@ add at hardhat.config.js: `require('hardhat-contract-sizer');`
 
 
 # Running tests
+
+## dependencies
+install mocha:
+```
+npm i --save-dev @types/mocha mocha
+```
+
+
 ## firing all scripts in your test folder:
 `npx hardhat test`
 ## firing single tests
