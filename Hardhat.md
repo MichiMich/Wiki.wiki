@@ -1,6 +1,11 @@
 
 # boilerplate
 ```
+npm install --save-dev hardhat typescript @types/node dotenv -D hardhat-deploy @nomiclabs/hardhat-etherscan @typechain/hardhat @nomiclabs/hardhat-ethers @nomiclabs/hardhat-waffle @openzeppelin/contracts @types/mocha @nomiclabs/hardhat-ethers@npm:hardhat-deploy-ethers ethers mocha chai
+```
+
+
+```
 npm i --save-dev hardhat dotenv @nomiclabs/hardhat-ethers@npm:hardhat-deploy-ethers ethers @nomiclabs/hardhat-etherscan @nomiclabs/hardhat-waffle chai ethereum-waffle hardhat hardhat-contract-sizer hardhat-deploy hardhat-gas-reporter prettier prettier-plugin-solidity solhint solidity-coverage dotenv @openzeppelin/hardhat-upgrades @nomiclabs/hardhat-ethers ethers @openzeppelin/contracts chai
 
 ```
