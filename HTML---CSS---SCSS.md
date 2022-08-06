@@ -5,7 +5,7 @@ See: [divs beside each other](https://coder-coder.com/display-divs-side-by-side/
 
 Since this had me multiple times, here is one pretty simple method:
 **html**:
-`
+```
 <div class="flex-container">
 
   <div class="flex-child magenta">
@@ -17,9 +17,9 @@ Since this had me multiple times, here is one pretty simple method:
   </div>
   
 </div>
-`
+```
 **CSS**:
-`
+```
 .flex-container {
     display: flex;
 }
@@ -32,4 +32,4 @@ Since this had me multiple times, here is one pretty simple method:
 .flex-child:first-child {
     margin-right: 20px;
 } 
-`
+```
