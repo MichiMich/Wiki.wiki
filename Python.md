@@ -17,3 +17,25 @@ C:\Users\YourUserName\AppData\Local\Programs\Python\Python39\python.exe -m venv 
 .\wantedFolderName\Scripts\activate
 ```
 
+## Keep track of the environments installations
+You should make a requirements.txt file with the installed requirenments, looking like this:
+```
+fastapi
+uvicorn
+```
+or with versions, or in range
+```
+fastapi==0.81.0
+uvicorn>=0.17.6<=0.17.9
+```
+
+we can then install it with:
+activate virtualenv
+```
+.\wantedFolderName\Scripts\activate
+```
+install requirenments:
+```
+pip install -r requirements.txt
+```
+
