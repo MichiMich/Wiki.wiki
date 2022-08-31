@@ -26,7 +26,7 @@ uvicorn
 or with versions, or in range
 ```
 fastapi==0.81.0
-uvicorn>=0.17.6<=0.17.9
+uvicorn>=0.17.6,<0.17.9
 ```
 
 we can then install it with:
