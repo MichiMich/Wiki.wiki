@@ -32,7 +32,7 @@ uvicorn>=0.17.6,<0.17.9
 we can then install it with:
 activate virtualenv
 ```
-.\wantedFolderName\Scripts\activate
+.\venv\Scripts\activate
 ```
 install requirenments:
 ```
