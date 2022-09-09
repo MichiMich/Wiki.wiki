@@ -15,6 +15,65 @@ press F12 on your browser and go to react:
 
 ![image](https://user-images.githubusercontent.com/31065571/161032335-617a57e9-d92a-4ba6-b645-9058d113d01f.png)
 
+# Router
+
+Using multipile pages and/or navbar and showing the right content for them works with the BrowserRouter in Reactjs.
+
+## Code example
+Here is the code of the App.tsx file:
+```
+import { Home } from "./components/Home";
+import LinkOriginal from "./components/Link";
+import MasterChiefOriginal from "./components/Halo/MasterChief";
+import SunDownTree from "./components/SunDownTree";
+import SnowOwl from "./components/Owls/SnowOwl";
+import { BrowserRouter, Routes, Route } from "react-router-dom";
+import { MasterChiefAdapted } from "./components/Halo/MasterChiefAdapted";
+import { LinkSeries } from "./components/Link/Series";
+
+function App() {
+  return (
+    <>
+      {/* define available routes, can be accessed by the a and href tag then */}
+      <BrowserRouter>
+        <Routes>
+          {/* <Route index element={<Home />} /> */}
+          <Route path="/LinkSeries" element={<LinkSeries />} />
+          <Route path="/MasterChief" element={<MasterChiefOriginal />} />
+          <Route path="/SunDownTree" element={<SunDownTree />} />
+          <Route path="/" element={<Home />} />
+          <Route path="/MasterChiefAdapted" element={<MasterChiefAdapted />} />
+          <Route path="/SnowOwl" element={<SnowOwl />} />
+          <Route path="/Link" element={<LinkOriginal />} />
+        </Routes>
+      </BrowserRouter>
+    </>
+  );
+}
+
+export default App;
+```
+
+## Server settings - 404 error after build
+If the build was done with ```npm run build``` and the data was transferred to a server, it will most likely result
+in a 404 error by trying to access the subpaths like `yourWebsite.com/wantedpath`. This is the case because
+we need to tell the server to search at the index.html for the routing. 
+Create a new file called `.htaccess` with the following content:
+
+```
+<IfModule mod_rewrite.c>
+RewriteEngine On
+RewriteBase /subdirectory
+RewriteRule ^index\.html$ - [L]
+RewriteCond %{REQUEST_FILENAME} !-f
+RewriteCond %{REQUEST_FILENAME} !-d
+RewriteCond %{REQUEST_FILENAME} !-l
+RewriteRule . /index.html [L]
+</IfModule>
+```
+and place it on the server. Routing should work fine now
+
+
 
 # use svgs
 ## import
